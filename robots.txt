@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rittl-ca.github.io/sitemap.xml
